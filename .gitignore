@@ -1,0 +1,16 @@
+node_modules/
+**/node_modules/
+**/dist/
+**/.env
+*.log
+
+# Local IDE state, credentials and private keys
+.vs/
+.env
+.env.*
+**/.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+*.pfx
